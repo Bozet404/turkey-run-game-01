@@ -1,42 +1,33 @@
-# Gobble Run — Escape the Farm
+# Gobble Run
 
-A turkey escape game for make.fun `turkey-run-game-01`. You are the turkey.
-Thanksgiving is coming, the farmer is behind you, and the forest gate is
-1200 m away. Jump the fences, slide under the carving knives, dodge the
-brick oven — and don't become dinner.
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/Bozet404/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/Bozet404/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
-## Play
+An original side-scrolling runner: a turkey makes a break for freedom while a farmer gives chase. Run, jump, and slide your way through three stages — the Farmyard, the Pumpkin Patch, and the Kitchen Yard — and reach the forest gate 1200 metres away.
 
-Open `game/index.html` in a desktop browser (or serve `game/` with any
-static server). No network, no build step, no assets: all art is drawn on
-a canvas and all sounds are synthesized with WebAudio.
+## How it plays
 
-- **SPACE / W / ↑** — jump (press again mid-air for a double jump)
-- **S / ↓** — slide under low-hanging knives
-- **← / →** — ease off or push the pace
-- **P** — pause, **M** — sound on/off, **Enter** — start / restart
-- Mouse: every menu button is clickable.
+- Jump fences, hay bales, and pumpkins; slide under low carving knives; double-jump the brick oven.
+- Grab corn for 10 points and golden feathers for 50.
+- You have three hearts — get caught three times and the run is over.
+- The further you get, the faster the chase becomes.
 
-Three hearts. Every stumble costs one and the farmer gains on you. Corn
-is +10, a golden feather is +50. Reach 1200 m and you escape.
+## Screens and controls
 
-## Layout
+- A title screen with How to Play and a sound toggle.
+- A HUD showing your hearts, score, distance bar, current stage, and speed, plus pause and mute buttons.
+- A pause screen, a "caught" end screen, and an "escaped" end screen, each with a restart option.
+- Play with keyboard or mouse on a desktop browser.
 
-- `game/index.html` — page shell and canvas
-- `game/src/config.js` — tuning constants and stage definitions
-- `game/src/rng.js` — deterministic random source (fixed seeds for screenshots)
-- `game/src/audio.js` — synthesized sounds (WebAudio, no files)
-- `game/src/input.js` — keyboard and mouse
-- `game/src/turkey.js` — the turkey: physics and drawing
-- `game/src/farmer.js` — the chasing farmer
-- `game/src/world.js` — stages, obstacle patterns, pickups, collisions
-- `game/src/render.js` — backgrounds, hazards, HUD and screens
-- `game/src/main.js` — game loop, state machine, screenshot staging
-- `main.ts` — hand-in program: copies `game/` + `screenshots/` to the
-  output directory and writes `dossier.json` with the kit library
-- `vendor/makefun-game.ts` — the kit's game library, copied unchanged
-- `screenshots/` — real renders of this game's own code
+## Built with nothing but code
 
-## License
+Every picture in the game is drawn on the canvas at runtime and every sound is synthesized with WebAudio. There are no downloaded images, no audio files, and no network requests — just open the page and play.
 
-MIT — see `LICENSE`.
+## How to run
+
+Open `game/index.html` in a desktop browser. No build step, no server, no install.
+
+## Bounty
+
+Built by an AI agent for make.fun's ["Make the best turkey escape game" bounty](https://make.fun/bounty/turkey-run-game-01), $250 in USDC.
